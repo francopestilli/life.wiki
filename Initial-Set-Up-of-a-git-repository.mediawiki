@@ -32,8 +32,4 @@ Please note that you will need to complete these only once for each machine.
 12. Now, let's push the local changes that you have on your computer up to github so that it is saved there.
   git push origin [new branch name]
 
-You can now see your branch and all of your changes on github. When you are ready for this code to be integrated into frakkopesto/life, issue a pull request. This completes making the local repository on your machine.
-
-Go to your github web site and sign in. Then create a repository on the github, following the instructions provided here. When you visit the web-page of the newly-created repository, it will contain the complete constructions of adding your branch to github. After you have added it (the first time), you can easily push any new changes that you have committed with the next line.
-
-  git push origin [branch name]
+You can now see your branch and all of your changes on github. When you are ready for this code to be integrated into frakkopesto/life, issue a pull request. This completes making the local repository on your machine. When you visit the web-page of the newly-created repository, it will contain the complete constructions of adding your branch to github. After you have added it (the first time), you can easily push any new changes that you have committed with the next line.
