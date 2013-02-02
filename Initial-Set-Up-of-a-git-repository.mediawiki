@@ -2,35 +2,34 @@ Please note that you will need to complete these only once for each machine.
 
 1. Install git on your machine from above.
 
-2. Create an account on Github
+2. Create an account on Github.
 
-3. Go to the https://github.com/frakkopesto/life Page
+3. Go to the https://github.com/frakkopesto/life Page.
 
-4. Create a 'Fork' into your own repository
+4. Create a 'Fork' into your own repository.
 
-5. Go to your own folder (for example, ~/matlab/git/) and clone this into your local machine so you have it locally
+5. Go to your own folder (for example, ~/matlab/git/) and clone this into your local machine so you have it locally.
   git clone https://github.com/(YOUR USERNAME)/life.git
 
-6. Cd into the repository that you just created
+6. Cd into the repository that you just created.
   cd life
 
-7. Connect back to the 'upstream' repo from frakkopesto/life to allow you to pull in remote changes from frakkopesto/life easily
-  git remote add upstream https://github.com/frakkopest/life.git
+7. Connect back to the 'upstream' repo from frakkopesto/lise to allow you to pull in remote changes from frakkopesto/life easily.
+  git remote add upstream https://github.com/frakkopesto/life.git
 
-8. When you want to make a change to the code, create a branch for your changes
+8. When you want to make a change to the code, create a branch for your changes.
+  git branch [new branch name]
 
-9. git branch [new branch name]
-
-10. Move into your new branch
+9. Move into your new branch.
   git checkout [new branch name]
 
-11. Make any changes that you want.  Commit your changes to your branch
+10. Make any changes that you want.  
+  some code here
 
-12. git commit -am "Your Message Here"
+11. Commit your changes to your branch
+  git commit -am "Your Message Here"
 
-13. Now, let's push the local changes that you have on your computer up to github so that it is saved there.
+12. Now, let's push the local changes that you have on your computer up to github so that it is saved there.
   git push origin [new branch name]
 
 You can now see your branch and all of your changes on github. When you are ready for this code to be integrated into frakkopesto/life, issue a pull request. 
-
-
