@@ -1,0 +1,1 @@
+git log -p: shows the log with the actual changes to the code (diff)
