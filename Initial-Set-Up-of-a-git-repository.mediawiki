@@ -14,8 +14,12 @@ Please note that you will need to complete these only once for each machine.
 6. Cd into the repository that you just created.
   cd life
 
-7. Connect back to the 'upstream' repo from frakkopesto/lise to allow you to pull in remote changes from frakkopesto/life easily.
-  git remote add upstream https://github.com/frakkopesto/life.git
+7. Set up an 'upstream' pointer to the online repository. THis will require setting up correctly your github user account (see appropriate section).
+  git config --global user.name "francopestilli"
+  git config --global user.email francopestilli@gmail.com
+
+Add the upstream pointing to the online repository using yoru user:
+  git remote add upstream https://francopestilli@github.com/brain-life/life.git
 
 8. When you want to make a change to the code, create a branch for your changes.
   git branch [new branch name]
