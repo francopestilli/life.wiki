@@ -26,6 +26,8 @@ Alternative the example below:
  upstream	https://francopestilli@github.com/brain-life/life.git (fetch)
  upstream	https://francopestilli@github.com/brain-life/life.git (push)
 
+ i1:life (add_files_from_original) $git fetch upstream
+ Password: 
 
  i1:life (add_files_from_original) $git push upstream add_files_from_original
  Password: 
