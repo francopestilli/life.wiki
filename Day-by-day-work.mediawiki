@@ -17,3 +17,20 @@ Delete a branch locally (that has been cleared and integrated into master):
 
 Delete a branch online (github)
  git push origin :vs_mrtrix
+
+Alternative the example below:
+
+ i1:life (add_files_from_original) $git remote -v
+ origin	https://github.com/brain-life/life.git (fetch)
+ origin	https://github.com/brain-life/life.git (push)
+ upstream	https://francopestilli@github.com/brain-life/life.git (fetch)
+ upstream	https://francopestilli@github.com/brain-life/life.git (push)
+
+
+ i1:life (add_files_from_original) $git fetch upstream
+ Password: 
+ i1:life (add_files_from_original) $git push upstream add_files_from_original
+ Password: 
+ Total 0 (delta 0), reused 0 (delta 0)
+ To https://francopestilli@github.com/brain-life/life.git
+ * [new branch]      add_files_from_original -> add_files_from_original
