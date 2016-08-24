@@ -11,10 +11,10 @@ Push the changes online:
  git push origin life_devo
 
 Make a branch:
-git branch name_branch_01
+ git branch name_branch_01
 
 Push the branch upstream:
-git push -u origin name_branch_01
+ git push -u origin name_branch_01
 
 Now you can go online and start a pull request to merge the life_devo repository into the master repository. There are alternative commands from the terminal to do that but I am not writing this down here. After the pull request has been accepted you can potentially delete the copies of the repository (life_devo) from your local machine and from the cloud (see next lines).
 
