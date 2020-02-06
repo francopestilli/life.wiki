@@ -6,7 +6,7 @@ Hereafter we assume that you normally work from fork of the repository, commit a
 
 To do so. We will go into the forked repository on github. In the [Commits tab](https://github.com/frakkopesto/vistasoft/commits/master).
 
-Find the commit you think it is problematic and you would like to test code bofore that.
+Find the commit you think it is problematic and you would like to test code before that.
 
 Get the the Sha-1 (hash) identifier for the commit right before the bad one. You can find these sha-1 number son the right-hand portion of the screen for each commit you can see a letter/number combination (a hex number). As you roll over that hex number with the mouse a copy icon will appear.
 
